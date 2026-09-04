@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+card_catalog.db
+node_modules/
+frontend/dist/
+.pytest_cache/
